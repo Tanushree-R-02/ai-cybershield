@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+cryptography
+watchdog
+psutil
+scikit-learn
+pywebview
+pyinstaller
+pytest
+httpx
